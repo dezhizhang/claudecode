@@ -6,7 +6,7 @@
 curl -fsSL https://claude.ai/install.sh | bash
 ```
 
-## 配置 claudecode
+## 配置 kim
 
 ```bash
 export ANTHROPIC_API_KEY="xxxx"
